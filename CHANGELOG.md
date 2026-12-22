@@ -7,6 +7,10 @@ and this project's packages adheres to [Semantic Versioning](http://semver.org/s
 
 ## [Unreleased]
 
+### Changed
+
+- Image: Update kubectl to v1.38.0.
+
 ### Fixed
 
 - The Update Kubectl workflow prints the `github` context through an environment variable so the shell cannot evaluate its contents.
